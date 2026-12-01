@@ -2,8 +2,6 @@
 
 > Extract what a public health figure actually says on a topic — and triangulate it honestly against the best evidence.
 
-**Try it free:** [health-triangulation.vercel.app](https://health-triangulation.vercel.app/) — no setup required.
-
 A conversational tool that takes a rigorous epistemic methodology — full-context primary-source extraction paired with calibrated honest assessment — and generalizes it across any public health figure, any topic, any combination.
 
 The unit of work is **a perspective to triangulate**, not a research question. That's what makes it different from a general health research agent.
